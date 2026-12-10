@@ -1,4 +1,4 @@
-# Project search
+# vimwok-project-search
 
 Find files and text, browse recent files and apply reviewed replacements to buffers.
 
@@ -6,7 +6,7 @@ Find files and text, browse recent files and apply reviewed replacements to buff
 require("nvim_project_search").setup()
 ```
 
-Requires nvim-editor-core. The native backend provides `find()`, `recent()`, `grep()` and `replace()`. It lists replacement candidates in quickfix and asks before editing buffers. The Telescope backend uses ripgrep and can replace a reviewed subset. `apply(entries, search, replacement, cwd)` uses the same buffer-only engine.
+Requires vimwok-editor-core. The native backend provides `find()`, `recent()`, `grep()` and `replace()`. It lists replacement candidates in quickfix and asks before editing buffers. The Telescope backend uses ripgrep and can replace a reviewed subset. `apply(entries, search, replacement, cwd)` uses the same buffer-only engine.
 
 <!-- package-keys -->
 ## Developer profile shortcuts
