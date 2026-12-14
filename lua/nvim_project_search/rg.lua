@@ -2,7 +2,7 @@
 local M = {}
 local excluded = { "node_modules", "__pycache__", ".venv", "venv" }
 local function flags(ignored)
-    local args = { "--hidden", "--glob", "!.git/**" }
+    local args = { "--hidden", "--glob", "!**/.git" }
     if ignored then args[#args + 1] = "--no-ignore"
     else
         for _, directory in ipairs(excluded) do

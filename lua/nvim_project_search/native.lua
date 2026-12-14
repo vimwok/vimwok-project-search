@@ -12,7 +12,7 @@ local function collect(root, ignored)
             if not name then break end
             local path = dir .. "/" .. name
             if kind == "directory" and name ~= ".git" and (ignored or not skipped[name]) then pending[#pending + 1] = path
-            elseif kind == "file" then
+            elseif kind == "file" and name ~= ".git" then
                 files[#files + 1] = path
                 if #files >= 5000 then break end
             end

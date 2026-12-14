@@ -14,7 +14,7 @@ local function attach_file_keys(prompt, map)
         if type(filename) ~= "string" or #picker:get_multi_selection() > 0 then
             return actions.select_tab_drop(prompt)
         end
-        local path = vim.fs.normalize(filename)
+        local path = vim.fs.normalize(filename, { expand_env = false })
         if not path:match("^/") and not path:match("^%a:/") and picker.cwd then
             path = picker.cwd .. "/" .. path
         end
